@@ -3,3 +3,4 @@ __pycache__/
 .pytest_cache/
 *.pyc
 .env
+report/Assignment-4-Report.pdf
